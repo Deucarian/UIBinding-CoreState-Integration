@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.ui-binding.core-state-integration",
-  "displayName": "Deucarian UI Binding Core State Integration",
+  "displayName": "KernKit UI Binding Core State Integration",
   "samplePolicy": "playable-scene",
   "ownedCapabilities": [],
   "runtimeAssemblies": [
